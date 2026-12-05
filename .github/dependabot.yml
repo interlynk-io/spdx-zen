@@ -17,7 +17,7 @@ updates:
       - "dependencies"
       - "go"
     commit-message:
-      prefix: "chore"
+      prefix: "chore(deps)"
       include: "scope"
     pull-request-branch-name:
       separator: "-"
@@ -36,5 +36,5 @@ updates:
       - "dependencies"
       - "github-actions"
     commit-message:
-      prefix: "ci"
+      prefix: "chore(deps)"
       include: "scope"
